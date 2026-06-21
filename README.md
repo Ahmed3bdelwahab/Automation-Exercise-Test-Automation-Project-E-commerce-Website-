@@ -1,0 +1,2 @@
+# Automation-Exercise-Test-Automation-Project-E-commerce-Website-
+Designed and implemented a scalable test automation framework for the Automation Exercise e-commerce platform using  Selenium WebDriver, TestNG, and POM design pattern. Automated end-to-end test scenarios user registration, login, cart management. Applied data-driven testing techniques, generated detailed test execution reports using Allure Reports
