@@ -1,0 +1,37 @@
+{
+  "product" :
+  {
+    "name": "Samsung galaxy s6",
+    "price": "$360",
+    "description": "The Samsung Galaxy S6 is powered by 1.5GHz octa-core Samsung Exynos 7420 processor and it comes with 3GB of RAM. The phone packs 32GB of internal storage cannot be expanded."
+  },
+  "messages" :
+  {
+    "cartAdded": "Product added"
+  },
+  "product2" :
+  {
+    "name": "Samsung galaxy s6",
+    "price": "$360 *includes tax",
+    "description": "The Samsung Galaxy S6 is powered by 1.5GHz octa-core Samsung Exynos 7420 processor and it comes with 3GB of RAM. The phone packs 32GB of internal storage cannot be expanded."
+  },
+  "product3" :
+  {
+    "name": "Samsung galaxy s6",
+    "price": "360",
+    "total": "360"
+  },
+  "cartMessages" :
+  {
+    "cartAdded": "Thank you for your purchase!",
+    "emptyCart": "Please fill out Name and Creditcard."
+  },
+  "data":
+  {
+    "username": "testUser",
+    "password": "testPassword",
+    "successMSG" :"Sign up successful.",
+    "failMSG" :"This user already exist."
+  }
+
+}
